@@ -1,0 +1,400 @@
+body{
+    font-family: "Comfortaa", sans-serif;
+}
+.navbar{
+    background:#f3d7a3e3;
+
+}
+#heroSection{
+    width:100%;
+    height:80vh;
+    background: #f8ecbf;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+.myImage{
+    border-radius: 50%;
+    height:150px;
+    border:5px solid white;
+}
+.heroSectionContent{
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 10px;
+}
+p{
+    margin:0px;
+}
+.heroButton{ 
+    background: black; 
+    color:white;
+     padding:15px 35px; 
+     margin-top:35px ;
+     margin-right: 20px;
+    }  
+.heroSectionContent p{
+     font-weight: 600; 
+     font-size: 28px;
+     }
+.focus-text{
+    font-weight: 800;
+    font-size: 35px;
+}
+#aboutMe{
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid black; */
+    width:95%;
+    margin:auto;
+} 
+.aboutp1,.aboutp2{
+    width:42%;
+    margin: 10px;
+}
+.aboutp1{
+    text-align: center;
+}
+.aboutp1 img{
+    border-radius: 10px;
+}
+.aboutp2 p{
+    font-size: 15px;
+    font-weight: bold;
+}
+#skillsSection{
+    display:flex;
+    flex-direction: column;
+    width:95%;
+    margin: 20px;;
+}
+/* .skillDiv {
+    box-shadow: 4px 4px 4px rgba(0,0,0,0.25);
+    border:5px solid gray;
+    border-radius: 10px;
+    display: flex;
+    min-height: 100px;
+    margin: 20px;
+} */
+.skillDiv {
+    box-shadow: 4px 4px 4px rgba(0,0,0,0.25);
+    border:5px solid gray;
+    border-radius: 10px;
+    display: flex;
+}
+
+.heading{
+    width:fit-content;
+    text-decoration: underline;
+}
+/* .skillDiv p{
+font-weight:bolder;
+font-size:25px;
+margin-left: 20px;
+padding:10px;
+} */
+/* .skillDiv .p1{
+    width:25px;
+    text-align: center;
+}
+.skillDiv .p2{
+    width:75px;
+    text-align: center;
+}
+.skillsList{
+    font-weight: bold;
+    font-size: 15px;
+} */
+/* .skillDiv .p1{
+    width:25px;
+    text-align: center;
+    background: palegoldenrod;
+}
+.skillDiv .p2{
+    width:75px;
+    text-align: center;
+}
+.skillsList{
+    font-weight: bold;
+    font-size: 15px;
+    display: flex;
+    list-style: none;
+    gap:20px;
+} */
+.skillDiv .p1{
+    width:25%;
+    text-align: center;
+    background: palegoldenrod;
+}
+/* .skillDiv .p2{
+    width:75%;
+    text-align: center;
+}
+.skillsList{
+    font-weight: bold;
+    font-size: 15px;
+    display: flex;
+    list-style: none;
+    gap:20px;
+} */
+.skillDiv .p2{
+    width:75%;
+    text-align: center;
+}
+.skillsList{
+    display:flex;
+    list-style-type: none;
+    gap:20px;
+}
+.project{
+    display:flex;
+    border: 5px solid rgb(182, 176, 176);
+    width:95%;
+    margin: auto;
+    padding: 15px;
+    box-shadow: 5px,5px,5px,rgba(0,0,0,0.25);
+    /* box-shadow: 0px,0px,15px,rgba(0,0,0,0.25); here only it spreads with 10 px for 4 sides */
+}
+.project .p1{
+width:50%;
+}
+.project .p1 img{
+    border-radius: 10px;
+}
+.project .p2{
+    width:50%;
+    text-align: center;
+}
+.githubButton{
+    background: black;
+    color: white;
+    padding:5px,10px;
+    font-weight: bold;
+}
+.demoButton{
+    background: black;
+    color: white;
+    padding:5px,10px;
+    font-weight: bold;
+}
+#contactSection{
+border:5px solid rgb(174, 170, 170);
+width:95%;
+margin: auto;
+align-items: center;
+min-height: 200px;
+background: rgb(239, 249, 237);
+    /* border: 5px solid rgb(180, 140, 140);
+    width:95%;
+    margin: auto;
+    display:flex; */
+}
+/* .contactButtons{
+    /* display: flex;
+    justify-content: center;
+    gap:20px */
+    /* display: flex;
+    flex-direction: column;
+    gap:20px;
+    align-items: center;
+ } */ 
+.contactButtons{
+    display:flex;
+    justify-content: center;
+    gap: 20px;
+}
+.contactDivOne{
+    background:black;
+    color:white;
+    /* background:red;
+    display: flex;
+    color: white;
+    border-radius: 10px;
+    align-items: center;
+    gap: 15px;
+    padding: 20px; */
+    border-radius:10px;
+    display: flex; 
+    width:40%;
+    margin-left:100px;
+    padding:10px;
+    align-items: center;
+    gap: 20px;
+}
+.contactDivTwo{
+    background:black;
+    color:white;
+    display: flex;
+    border-radius: 10px;
+    width:40%;
+    margin-left:100px;
+    padding:10px;
+    align-items: center;
+    gap: 20px;
+}
+.contactDivOne:hover , .contactDivTwo:hover{
+    cursor: pointer;
+}
+footer{
+    background: #e4e3df;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+/* @media only screen and(max-width:768px){
+    
+    nav{
+        width:100%;
+    }
+    #aboutMe{
+        flex-direction: column;
+        border: 5px solid black;
+    }
+    .aboutp1,.aboutp2{
+        width:100;
+    }
+    .aboutp1{
+    text-align: center;
+}
+.aboutp1 img{
+    border-radius: 10px;
+}
+
+} */
+ @media only screen and (max-width: 768px) {
+  nav {
+    width: 100%;
+  }
+  /* It means: apply the following CSS only when the screen width is ≤ 768px.
+768px is a common breakpoint for tablets and mobile devices (Bootstrap uses it too).
+Everything below that width triggers our responsive adjustments. */
+
+  #heroSection {
+    height: auto;
+    padding: 30px 10px;
+  }
+
+  .heroSectionContent p {
+    font-size: 20px;
+    text-align: center;
+  }
+  .heroButtons {
+    flex-direction: column;  /* stack buttons vertically */
+    gap: 15px;               /* equal gap between each button */
+    align-items: center; 
+   /* center them horizontally */
+  }
+
+  .heroButtons .heroButton {
+    width: 80%;              /* make buttons wider for small screens */
+    font-size: 16px;
+    padding: 10px 0;
+    background: black;
+    color: white;
+    margin-top: 10px;
+    
+  }
+  .focus-text {
+    font-size: 25px;
+  }
+  
+  #aboutMe {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .aboutp1,
+  .aboutp2 {
+    width: 100%;
+    text-align: center;
+  }
+
+  #skillsSection {
+    width: 100%;
+    margin: 10px auto;
+  }
+
+  .skillDiv {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .skillDiv .p1,
+  .skillDiv .p2 {
+    width: 100%;
+  }
+
+  .skillsList {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0;
+  }
+
+  .project {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .project .p1,
+  .project .p2 {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* .contactButtons {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .contactDivOne,
+  .contactDivTwo {
+    width: 80%;
+    margin: 0;
+    justify-content: center;
+  } */
+
+  /* Existing responsive rules... */
+
+  .contactButtons {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .contactDivOne,
+  .contactDivTwo {
+    width: 85%;               /* Same width for both boxes */
+    margin: 0;                /* Remove left margin */
+    display: flex;            /* Keep image + text side-by-side */
+    align-items: center;      /* Center vertically */
+    justify-content: flex-start; /* Logo left, text right */
+    background: black;
+    color: white;
+    border-radius: 10px;
+    padding: 15px;            /* Equal padding */
+    gap: 15px;                /* Space between logo and text */
+  }
+
+  .contactDivOne img,
+  .contactDivTwo img {
+    height: 35px;
+    width: 35px;
+  }
+
+  .contactContent p {
+    margin: 0;
+    font-size: 16px;          /* Same text size */
+    text-align: left;
+  }
+
+
+  footer {
+    font-size: 14px;
+  }
+}
